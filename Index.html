@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Sabor de Nuestra Tierra - Reserva tus Bolones</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --brand-orange: #f48132;
+            --brand-cream: #fdf6e3;
+            --brand-brown: #3d2314;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--brand-cream);
+            color: var(--brand-brown);
+            scroll-behavior: smooth;
+        }
+        .font-title {
+            font-family: 'Bangers', cursive;
+            letter-spacing: 2px;
+        }
+        .bg-orange-custom { background-color: var(--brand-orange); }
+        .text-orange-custom { color: var(--brand-orange); }
+        .border-orange-custom { border-color: var(--brand-orange); }
+        
+        .hero-pattern {
+            background-image: radial-gradient(#f48132 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+
+        .checkered-border {
+            background-image: linear-gradient(45deg, #f48132 25%, transparent 25%), 
+                              linear-gradient(-45deg, #f48132 25%, transparent 25%), 
+                              linear-gradient(45deg, transparent 75%, #f48132 75%), 
+                              linear-gradient(-45deg, transparent 75%, #f48132 75%);
+            background-size: 20px 20px;
+            background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Navbar -->
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-orange-200 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <div class="font-title text-2xl text-orange-custom italic">EL SABOR DE NUESTRA TIERRA</div>
+            <div class="hidden md:flex space-x-8 font-semibold text-sm uppercase tracking-wider">
+                <a href="#inicio" class="hover:text-orange-custom transition">Inicio</a>
+                <a href="#menu" class="hover:text-orange-custom transition">Menú</a>
+                <a href="#proceso" class="hover:text-orange-custom transition">Receta</a>
+                <a href="#contacto" class="hover:text-orange-custom transition text-orange-custom font-bold">Reserva</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="relative min-h-[85vh] flex items-center justify-center bg-orange-custom text-white py-20 px-4 overflow-hidden">
+        <div class="absolute inset-0 opacity-10 hero-pattern"></div>
+        <div class="relative z-10 text-center max-w-6xl grid md:grid-cols-2 gap-12 items-center">
+            <div class="text-left">
+                <h1 class="font-title text-7xl md:text-9xl mb-6 drop-shadow-lg uppercase italic leading-none">¡EL MEJOR BOLÓN!</h1>
+                <p class="text-xl md:text-3xl mb-10 font-light max-w-2xl">
+                    Bolones crujientes por fuera, suaves por dentro. Tradición que se siente en cada bocado.
+                </p>
+                <div class="flex flex-wrap gap-4 items-center">
+                    <a href="#menu" class="bg-white text-orange-custom font-bold px-10 py-4 rounded-full text-lg shadow-xl hover:scale-105 transition-transform uppercase">Reserva el tuyo</a>
+                    <span class="font-title text-3xl border-b-4 border-white inline-block">Sabor 100% Criollo</span>
+                </div>
+            </div>
+            <div class="relative group">
+                <img src="1.png" alt="[Bolones Recién Hechos]" class="rounded-3xl shadow-2xl border-8 border-white/20 rotate-2 group-hover:rotate-0 transition-all duration-500 w-full max-w-lg mx-auto">
+                <div class="absolute -top-6 -right-6 bg-yellow-400 text-orange-800 font-title text-5xl p-6 rounded-full shadow-2xl -rotate-12 border-4 border-white">
+                    $1.50
+                </div>
+            </div>
+        </div>
+        <div class="absolute top-10 right-10 w-24 h-24 text-white/20 animate-pulse hidden md:block">
+            <svg viewBox="0 0 100 100" fill="currentColor"><polygon points="50,0 61,35 98,35 68,57 79,91 50,70 21,91 32,57 2,35 39,35"/></svg>
+        </div>
+    </section>
+
+    <!-- Historia Breve -->
+    <section class="py-16 px-4 bg-white border-b border-orange-100">
+        <div class="max-w-4xl mx-auto text-center italic">
+            <p class="text-xl md:text-2xl leading-relaxed text-gray-600">
+                "Desde <span class="text-orange-custom font-bold">1516</span>, el plátano se convirtió en arte en nuestras tierras. En el Barrio Santa Rosa, mantenemos esa esencia intacta para tu reserva."
+            </p>
+        </div>
+    </section>
+
+    <!-- Menú Section -->
+    <section id="menu" class="py-24 px-4 bg-orange-50 relative">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="font-title text-6xl text-center mb-16 uppercase italic">Destaca de Nuestro Menú</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12 mb-20">
+                <!-- Bolón 1 -->
+                <div class="bg-white rounded-[3rem] p-8 shadow-2xl border-t-8 border-orange-custom group hover:-translate-y-2 transition-all text-center">
+                    <div class="h-80 rounded-[2rem] overflow-hidden mb-8 border-4 border-orange-50">
+                        <img src="2.png" alt="[Bolón de Chicharrón]" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <h3 class="font-title text-5xl mb-4 uppercase">Bolón de Chicharrón</h3>
+                    <div class="text-4xl font-bold text-orange-custom mb-4">$1.50</div>
+                    <span class="bg-orange-100 text-orange-800 px-6 py-2 rounded-full font-bold text-sm uppercase tracking-widest italic">El Favorito para Reservar</span>
+                </div>
+
+                <!-- Bolón 2 -->
+                <div class="bg-white rounded-[3rem] p-8 shadow-2xl border-t-8 border-orange-custom group hover:-translate-y-2 transition-all text-center">
+                    <div class="h-80 rounded-[2rem] overflow-hidden mb-8 border-4 border-orange-50">
+                        <img src="3.png" alt="[Bolón de Queso]" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <h3 class="font-title text-5xl mb-4 uppercase">Bolón de Queso</h3>
+                    <div class="text-4xl font-bold text-orange-custom mb-4">$1.50</div>
+                    <span class="bg-orange-100 text-orange-800 px-6 py-2 rounded-full font-bold text-sm uppercase tracking-widest italic">Reserva tu Corazón Fundido</span>
+                </div>
+            </div>
+
+            <!-- Banner Unificado -->
+            <div class="max-w-4xl mx-auto bg-brown-900 text-white p-10 rounded-[2.5rem] shadow-2xl relative overflow-hidden text-center" style="background-color: var(--brand-brown);">
+                <div class="absolute top-0 left-0 w-full h-4 checkered-border opacity-50"></div>
+                <h4 class="font-title text-5xl mb-4 text-orange-custom">¡COMBO COMPLETO!</h4>
+                <p class="text-2xl md:text-3xl font-light italic">
+                    Cualquier reserva incluye <span class="text-orange-custom font-bold">Café caliente</span> y <span class="text-orange-custom font-bold">Mayonesa opcional</span>.
+                </p>
+                <div class="mt-6 font-title text-3xl opacity-50 uppercase">Barrio Santa Rosa</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proceso Section -->
+    <section id="proceso" class="py-24 px-4 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="font-title text-5xl mb-4 uppercase">Nuestra Receta Artesanal</h2>
+                <div class="w-32 h-2 bg-orange-custom mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="bg-orange-50 p-8 rounded-[2rem] shadow-lg">
+                    <img src="4.png" alt="[Ingredientes]" class="w-full h-48 object-cover rounded-2xl mb-6 shadow-md">
+                    <h5 class="font-title text-3xl mb-4 text-orange-custom">Ingredientes</h5>
+                    <ul class="space-y-3 font-bold text-lg">
+                        <li>• Plátano verde fresco</li>
+                        <li>• Queso criollo/manaba</li>
+                        <li>• Sal y Especias</li>
+                        <li>• Cebolla paiteña</li>
+                        <li>• Manteca de cerdo premium</li>
+                    </ul>
+                </div>
+
+                <div class="text-center group">
+                    <div class="mb-6 rounded-full overflow-hidden shadow-2xl border-8 border-orange-100 aspect-square max-w-[280px] mx-auto">
+                        <img src="5.png" alt="[Majado a Mano]" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <h5 class="font-title text-3xl mb-3 uppercase italic">1. Pelado y Majado</h5>
+                    <p class="text-gray-500">Majamos el verde a mano para conservar esa textura tradicional que vas a reservar.</p>
+                </div>
+
+                <div class="text-center group">
+                    <div class="mb-6 rounded-full overflow-hidden shadow-2xl border-8 border-orange-100 aspect-square max-w-[280px] mx-auto">
+                        <img src="6.png" alt="[Fritura Crujiente]" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <h5 class="font-title text-3xl mb-3 uppercase italic">2. El Dorado Perfecto</h5>
+                    <p class="text-gray-500">Fritura técnica que garantiza el crujiente perfecto al momento de tu retiro.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section id="contacto" class="py-24 px-4 bg-brown-900 text-white relative overflow-hidden" style="background-color: var(--brand-brown);">
+        <div class="absolute bottom-0 right-0 w-80 h-80 checkered-border opacity-10"></div>
+        <div class="max-w-5xl mx-auto relative z-10">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="font-title text-7xl mb-6 italic uppercase leading-none">¡ASEGURA TU DESAYUNO!</h2>
+                    <p class="text-2xl mb-10 opacity-70 italic">Reservas abiertas en el Barrio Santa Rosa.</p>
+                    
+                    <div class="space-y-8 text-xl">
+                        <div class="flex items-center gap-6 group">
+                            <span class="bg-orange-custom p-4 rounded-2xl text-3xl group-hover:scale-110 transition">📞</span>
+                            <div>
+                                <p class="text-sm opacity-50 uppercase font-bold tracking-widest">Contacto Directo</p>
+                                <p class="font-bold text-2xl">098-059-7827</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-6 group">
+                            <span class="bg-orange-custom p-4 rounded-2xl text-3xl group-hover:scale-110 transition">📍</span>
+                            <div>
+                                <p class="text-sm opacity-50 uppercase font-bold tracking-widest">Punto de Entrega</p>
+                                <p class="font-bold text-2xl text-orange-custom uppercase">Barrio Santa Rosa, Vía Pto. Napo</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white/10 p-12 rounded-[3rem] backdrop-blur-xl border border-white/10 text-center">
+                    <p class="font-title text-4xl mb-8 italic">¿Vas a reservar?</p>
+                    <a href="https://wa.me/593980597827" target="_blank" class="block w-full bg-orange-custom hover:bg-orange-600 py-6 rounded-3xl font-bold text-2xl transition shadow-2xl hover:-translate-y-1 uppercase">
+                        RESERVAR POR WHATSAPP
+                    </a>
+                    <p class="mt-8 text-sm opacity-40 uppercase tracking-widest font-bold">Retiros de Lunes a Sábado</p>
+                </div>
+            </div>
+            
+            <footer class="mt-24 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 opacity-50 text-xs uppercase font-bold">
+                <p>SEBASTIÁN PAREDES - 3RO BGU &copy; 2024</p>
+                <div class="flex gap-6 tracking-widest">
+                    <span>Artesanal</span>
+                    <span>Tradicional</span>
+                    <span>Ecuatoriano</span>
+                </div>
+            </footer>
+        </div>
+    </section>
+
+</body>
+</html>
